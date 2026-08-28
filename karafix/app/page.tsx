@@ -103,7 +103,7 @@ export default function Home() {
                   <div className="grid grid-cols-2 gap-4">
                     <div className="space-y-2">
                       <Label htmlFor="brand" className="text-zinc-300 text-xs">برند دستگاه</Label>
-                      <Select onValueChange={(v) => setFormData({...formData, brand: v})}>
+                      <Select onValueChange={(v) => setFormData({...formData, brand: v ?? ""})}>
                         <SelectTrigger className="bg-zinc-950 border-zinc-800 text-white">
                           <SelectValue placeholder="انتخاب برند" />
                         </SelectTrigger>

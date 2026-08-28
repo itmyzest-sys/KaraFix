@@ -1,7 +1,7 @@
 "use client"
 
 import React from "react"
-import { Cpu, Send, ShieldCheck, PhoneCall, MapPin, Instagram, Telegram, MessageSquare } from "lucide-react"
+import { Cpu, Send, ShieldCheck, PhoneCall, MapPin, MessageSquare } from "lucide-react"
 
 export function FooterSection() {
   return (
