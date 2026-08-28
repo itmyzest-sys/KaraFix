@@ -12,6 +12,7 @@ import { RepairPricingTable } from "@/components/ui/repair-pricing"
 import { FeaturesEight } from "@/components/ui/features-eight"
 import { FeaturesGridBento } from "@/components/ui/features-grid-bento"
 import { CoverflowServices } from "@/components/ui/coverflow-services"
+import { ScrollBoardReveal } from "@/components/scroll-board-reveal"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
@@ -51,38 +52,8 @@ export default function Home() {
 
   return (
     <main className="min-h-screen">
-      {/* Hero Section */}
-      <section className="relative h-screen w-full bg-gradient-to-b from-zinc-950 via-purple-950/20 to-black flex items-center justify-center overflow-hidden">
-        {/* Background Effects */}
-        <div className="absolute inset-0 bg-[radial-gradient(#a855f7_1px,transparent_1px)] [background-size:24px_24px] opacity-10" />
-        <div className="pointer-events-none absolute top-1/4 left-1/4 w-96 h-96 bg-purple-600/20 blur-[120px] rounded-full" />
-        <div className="pointer-events-none absolute bottom-1/4 right-1/4 w-96 h-96 bg-violet-600/20 blur-[120px] rounded-full" />
-        
-        <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
-          <AnimatedUnderline
-            text="مرکز تخصصی جراحی و تعمیرات"
-            highlightText="بردهای الکترونیکی موبایل"
-          />
-          <p className="mt-6 text-lg md:text-xl text-zinc-400 max-w-2xl mx-auto leading-8">
-            اولین پلتفرم تخصصی عیب‌یابی و تعمیرات فوق‌تخصصی بردهای الکترونیکی موبایل با سیستم رهگیری زنده پستی و تحویل اکسپرس
-          </p>
-          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button 
-              onClick={() => document.getElementById("repair-form")?.scrollIntoView({ behavior: "smooth" })}
-              className="px-8 py-6 rounded-2xl bg-purple-600 hover:bg-purple-500 text-white font-semibold shadow-[0_0_40px_-10px_rgba(168,85,247,0.6)] transition text-base"
-            >
-              ثبت درخواست تعمیر
-            </Button>
-            <Button 
-              variant="outline"
-              onClick={() => document.getElementById("tracking-section")?.scrollIntoView({ behavior: "smooth" })}
-              className="px-8 py-6 rounded-2xl border-zinc-700 text-zinc-300 hover:border-purple-500/50 hover:text-white transition text-base"
-            >
-              پیگیری سفارش
-            </Button>
-          </div>
-        </div>
-      </section>
+      {/* Hero Section - Scroll-Driven Board Reveal Animation */}
+      <ScrollBoardReveal totalFrames={300} />
 
       {/* Repair Request Form Section */}
       <section id="repair-form" className="py-20 px-4 bg-zinc-950 relative">
